@@ -1,0 +1,21 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local server and test output
+*.log
+coverage/
+dist/
+
+# Secrets and private configuration
+.env
+.env.*
+!.env.example
+CAREER.md
+
+# Data and tool caches
+data/
+*.pbix
+*.pbi/
+*.cache
