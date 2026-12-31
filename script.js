@@ -61,3 +61,19 @@ if (lightbox) {
 document.querySelectorAll("[data-current-year]").forEach((element) => {
   element.textContent = String(new Date().getFullYear());
 });
+
+const realEstateContent = document.querySelector(".project-compact:first-child .project-content");
+if (realEstateContent && !realEstateContent.querySelector(".project-detail-list")) {
+  const details = document.createElement("ul");
+  details.className = "project-detail-list";
+  [
+    "Comparable municipal trends: 2017–2024.",
+    "Regional price series: 2017–2025.",
+    "Municipality map: 2025 reference."
+  ].forEach((text) => {
+    const item = document.createElement("li");
+    item.textContent = text;
+    details.append(item);
+  });
+  realEstateContent.querySelector(".mini-proof")?.before(details);
+}
