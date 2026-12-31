@@ -3,8 +3,7 @@
 const PORTFOLIO_CONFIG = {
   fullName: "Tom Hanquet",
   githubUrl: "https://github.com/thanquet-data",
-  linkedinUrl: "https://www.linkedin.com/in/tom-hanquet/",
-  email: "tom.hanquet@outlook.com"
+  linkedinUrl: "https://www.linkedin.com/in/tomhanquet/"
 };
 
 const navToggle = document.querySelector("[data-nav-toggle]");
@@ -29,7 +28,7 @@ document.querySelectorAll("[data-config]").forEach((element) => {
   const value = PORTFOLIO_CONFIG[element.dataset.config];
   if (!value) return;
   if (element.tagName === "A") {
-    element.href = element.dataset.config === "email" ? `mailto:${value}` : value;
+    element.href = value;
   } else {
     element.textContent = value;
   }
